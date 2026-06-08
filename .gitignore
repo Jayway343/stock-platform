@@ -1,0 +1,13 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+*.egg-info/
+.venv/
+venv/
+catboost_info/
+playground-series-s6e3/
+.claude/
